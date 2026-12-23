@@ -8,9 +8,9 @@ Scrape USPTO with a JSON API. This repo has working Python examples for DataGuru
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [USPTO Patent & Trademark Search](#uspto-patent-trademark-search) | Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by keyword, owner, or serial/patent number. | $0.0126 | [https://dataguru.cc/apis/uspto-search/](https://dataguru.cc/apis/uspto-search/) |
+| [USPTO Patent & Trademark Search](#uspto-patent-trademark-search) | Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by keyword, owner, or serial/patent number. | $0.0066 | [https://dataguru.cc/apis/uspto-search/](https://dataguru.cc/apis/uspto-search/) |
 | [USPTO Patent Details](#uspto-patent-details) | Extract full patent metadata, abstract, claims, description, classifications, and prior art citations from USPTO PPUBS. | $0.0015 | [https://dataguru.cc/apis/uspto-patent-details/](https://dataguru.cc/apis/uspto-patent-details/) |
-| [USPTO Trademark Details](#uspto-trademark-details) | Extract full trademark status, owner, goods & services classes, prosecution history, and file-wrapper documents from USPTO TSDR. | $0.0018 | [https://dataguru.cc/apis/uspto-trademark-details/](https://dataguru.cc/apis/uspto-trademark-details/) |
+| [USPTO Trademark Details](#uspto-trademark-details) | Extract full trademark status, owner, goods & services classes, prosecution history, and file-wrapper documents from USPTO TSDR. | $0.0015 | [https://dataguru.cc/apis/uspto-trademark-details/](https://dataguru.cc/apis/uspto-trademark-details/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by keyword, owner, or serial/patent number.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/search`
-- Price: $0.0126 per request ($12.60 per 1,000)
+- Price: $0.0066 per request ($6.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/uspto-search/
 - Documentation: https://dataguru.cc/documentation/uspto-search/
@@ -334,7 +334,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract full trademark status, owner, goods & services classes, prosecution history, and file-wrapper documents from USPTO TSDR.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/trademark-details`
-- Price: $0.0018 per successful request ($1.80 per 1,000)
+- Price: $0.0015 per successful request ($1.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/uspto-trademark-details/
 - Documentation: https://dataguru.cc/documentation/uspto-trademark-details/

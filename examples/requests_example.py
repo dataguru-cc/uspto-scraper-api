@@ -1,9 +1,9 @@
 """USPTO scraper API: requests example.
 
 Runs DataGuru's USPTO APIs and prints the JSON they return:
-  - USPTO Patent & Trademark Search: $0.0126 per request ($12.60 per 1,000)
+  - USPTO Patent & Trademark Search: $0.0066 per request ($6.60 per 1,000)
   - USPTO Patent Details: $0.0015 per successful request ($1.50 per 1,000)
-  - USPTO Trademark Details: $0.0018 per successful request ($1.80 per 1,000)
+  - USPTO Trademark Details: $0.0015 per successful request ($1.50 per 1,000)
 
 Setup:
     pip install -r requirements.txt
